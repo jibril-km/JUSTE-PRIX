@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Juste Prix — Moderne</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <main class="app">
+    <header class="top">
+      <h1>🎯 Juste Prix</h1>
+      <p class="sub">Slider • Indices visuels • Historique • Best</p>
+    </header>
+
+    <section class="hud">
+      <div class="pill">🎚️ Valeur : <span id="val">50</span></div>
+      <div class="pill">Essais : <span id="tries">0</span></div>
+      <div class="pill">🏆 Best : <span id="best">—</span></div>
+      <button id="new" class="btn">🔄 Nouveau</button>
+    </section>
+
+    <section class="panel">
+      <input id="range" type="range" min="1" max="100" value="50"/>
+      <div class="bar"><div id="heat"></div></div>
+      <button id="guess" class="btn">Deviner</button>
+      <div id="msg" class="msg"></div>
+      <div class="history" id="hist"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
